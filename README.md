@@ -170,9 +170,10 @@ The PE image has no relocations (everything is RIP-relative), so the firmware ca
 ```
 src/          assembly sources (bootx64.asm is the entry file; the rest is %included)
 prebuilt/     BOOTX64.EFI and BOOTX64_MP.EFI built from src/
-tools/        make_vhd.cmd, make_disk.sh, run_qemu.cmd, run_qemu.sh, UdpChat/ (.NET client)
+tools/        make_vhd.cmd, make_disk.sh, run_qemu.cmd, run_qemu.sh
 tests/        native kernel / forward-pass / tokenizer tests, mock-firmware harness
 q35pack/      .NET packer (safetensors -> qwen35.asmbin) and float reference implementation
+UdpChat/      .NET client
 system.txt    the "Her" persona prompt
 build.cmd, build.sh
 ```
